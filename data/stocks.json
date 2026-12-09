@@ -1,0 +1,122 @@
+[
+ {
+  "ticker": "MEBL",
+  "name": "Meezan Bank",
+  "sector": "Banking",
+  "yahoo": "MEBL.KA"
+ },
+ {
+  "ticker": "FFC",
+  "name": "Fauji Fertilizer Company",
+  "sector": "Fertilizer",
+  "yahoo": "FFC.KA"
+ },
+ {
+  "ticker": "LUCK",
+  "name": "Lucky Cement",
+  "sector": "Cement",
+  "yahoo": "LUCK.KA"
+ },
+ {
+  "ticker": "OGDC",
+  "name": "Oil and Gas Development Company",
+  "sector": "Oil & Gas",
+  "yahoo": "OGDC.KA"
+ },
+ {
+  "ticker": "HBL",
+  "name": "Habib Bank",
+  "sector": "Banking",
+  "yahoo": "HBL.KA"
+ },
+ {
+  "ticker": "UBL",
+  "name": "United Bank",
+  "sector": "Banking",
+  "yahoo": "UBL.KA"
+ },
+ {
+  "ticker": "PPL",
+  "name": "Pakistan Petroleum",
+  "sector": "Oil & Gas",
+  "yahoo": "PPL.KA"
+ },
+ {
+  "ticker": "MCB",
+  "name": "MCB Bank",
+  "sector": "Banking",
+  "yahoo": "MCB.KA"
+ },
+ {
+  "ticker": "BAHL",
+  "name": "Bank AL Habib",
+  "sector": "Banking",
+  "yahoo": "BAHL.KA"
+ },
+ {
+  "ticker": "NBP",
+  "name": "National Bank of Pakistan",
+  "sector": "Banking",
+  "yahoo": "NBP.KA"
+ },
+ {
+  "ticker": "ABL",
+  "name": "Allied Bank",
+  "sector": "Banking",
+  "yahoo": "ABL.KA"
+ },
+ {
+  "ticker": "BAFL",
+  "name": "Bank Alfalah",
+  "sector": "Banking",
+  "yahoo": "BAFL.KA"
+ },
+ {
+  "ticker": "HMB",
+  "name": "Habib Metropolitan Bank",
+  "sector": "Banking",
+  "yahoo": "HMB.KA"
+ },
+ {
+  "ticker": "AKBL",
+  "name": "Askari Bank",
+  "sector": "Banking",
+  "yahoo": "AKBL.KA"
+ },
+ {
+  "ticker": "EFERT",
+  "name": "Engro Fertilizers",
+  "sector": "Fertilizer",
+  "yahoo": "EFERT.KA"
+ },
+ {
+  "ticker": "DGKC",
+  "name": "D.G. Khan Cement",
+  "sector": "Cement",
+  "yahoo": "DGKC.KA"
+ },
+ {
+  "ticker": "MLCF",
+  "name": "Maple Leaf Cement",
+  "sector": "Cement",
+  "yahoo": "MLCF.KA"
+ },
+ {
+  "ticker": "FCCL",
+  "name": "Fauji Cement",
+  "sector": "Cement",
+  "yahoo": "FCCL.KA"
+ },
+ {
+  "ticker": "POL",
+  "name": "Pakistan Oilfields",
+  "sector": "Oil & Gas",
+  "yahoo": "POL.KA"
+ },
+ {
+  "ticker": "MARI",
+  "name": "Mari Energies",
+  "sector": "Oil & Gas",
+  "yahoo": "MARI.KA"
+ }
+]
